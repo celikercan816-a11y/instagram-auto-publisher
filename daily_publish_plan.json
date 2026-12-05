@@ -1,12 +1,19 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:50:49.938789+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T14:10:54.204925+00:00",
   "feed": [],
   "story": [],
   "feed_skipped_past_time": [
-    "08:30"
+    "08:30",
+    "10:30",
+    "12:30",
+    "14:30",
+    "16:30"
   ],
-  "story_skipped_blocks": [],
+  "story_skipped_blocks": [
+    "07:30-10:30",
+    "10:30-14:00"
+  ],
   "feed_reserved": [],
   "story_reserved": [],
   "needs_review": []
