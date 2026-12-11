@@ -1,25 +1,10 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T20:44:15.292359+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T21:51:51.055316+00:00",
   "feed": [],
   "story": [],
-  "feed_skipped_past_time": [
-    "08:30",
-    "10:30",
-    "12:30",
-    "14:30",
-    "16:30",
-    "18:30",
-    "20:30",
-    "22:00",
-    "23:30"
-  ],
-  "story_skipped_blocks": [
-    "07:30-10:30",
-    "10:30-14:00",
-    "14:00-18:00",
-    "18:00-22:00"
-  ],
+  "feed_skipped_past_time": [],
+  "story_skipped_blocks": [],
   "feed_reserved": [],
   "story_reserved": [],
   "needs_review": []
